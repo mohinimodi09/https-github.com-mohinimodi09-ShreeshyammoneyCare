@@ -6,6 +6,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { FileSpreadsheet, Scale, Settings2, ShieldAlert, Award, FileSearch, ArrowRight, Eye, Sparkles } from 'lucide-react';
+import dueDiligenceBanner from '@/src/assets/images/due_diligence_banner_1780230254767.png';
 
 interface DueDiligenceSectionProps {
   onTriggerContact: (service: string, extraNote: string) => void;
@@ -70,7 +71,7 @@ export default function DueDiligenceSection({ onTriggerContact }: DueDiligenceSe
             {/* Gorgeous custom branding due diligence asset representation */}
             <div className="relative rounded-3xl overflow-hidden shadow-md border border-slate-100 h-56 sm:h-64 bg-[#08182E]/5 flex items-center justify-center p-3 group mt-4">
               <img 
-                src="/src/assets/images/due_diligence_banner_1780230254767.png" 
+                src={dueDiligenceBanner} 
                 alt="Due Diligence Target Audit Report" 
                 className="w-full h-full object-contain group-hover:scale-102 transition-transform duration-700 pointer-events-none"
                 referrerPolicy="no-referrer"
