@@ -6,6 +6,7 @@
 import React from 'react';
 import { Landmark, Shield, Copyright, Globe } from 'lucide-react';
 import logoFallback from '@/src/assets/images/Logo.png';
+import shreeShyamLogo from '@/src/assets/images/shree_shyam_logo_1780747844943.png';
 interface FooterProps {
   onNavigate: (sectionId: string) => void;
   onLogoClick?: () => void;
@@ -32,7 +33,7 @@ export default function Footer({ onNavigate, onLogoClick }: FooterProps) {
                 className="w-13 h-13 rounded-full overflow-hidden bg-[#08182E]/95 p-0.5 flex items-center justify-center shadow-lg border-2 border-amber-500/50 hover:border-amber-500 group-hover:scale-110 active:scale-95 transition-all duration-300 relative"
               >
                 <img
-                  src="/src/assets/images/shree_shyam_logo_1780747844943.png"
+                  src={shreeShyamLogo}
                   onError={(e) => {
                     (e.target as HTMLImageElement).src = logoFallback;
                   }}

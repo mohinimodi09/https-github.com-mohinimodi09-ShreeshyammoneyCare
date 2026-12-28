@@ -7,6 +7,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { Sparkles, ArrowRight, ShieldCheck, Landmark, BarChart4, FileSpreadsheet, Check } from 'lucide-react';
 import InteractiveCalculator from './InteractiveCalculator';
+import portfolioEvaluationBanner from '@/src/assets/images/portfolio_evaluation_banner_1780230336675.png';
 
 interface ValuationAndRestatementsProps {
   onTriggerContact: (service: string, extraNote: string) => void;
@@ -165,7 +166,7 @@ export default function ValuationAndRestatements({ onTriggerContact }: Valuation
             <div className="relative py-8 px-4 sm:px-8">
               <div className="relative max-w-md mx-auto aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl group">
                 <img
-                  src="/src/assets/images/portfolio_evaluation_banner_1780230336675.png"
+                  src={portfolioEvaluationBanner}
                   alt="Portfolio Valuation"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 pointer-events-none"
                   referrerPolicy="no-referrer"

@@ -6,6 +6,7 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import logoFallback from '@/src/assets/images/Logo.png';
+import shreeShyamLogo from '@/src/assets/images/shree_shyam_logo_1780747844943.png';
 import { 
   Building2, 
   Settings, 
@@ -179,7 +180,7 @@ export default function CfoSopSection({ onTriggerContact }: CfoSopSectionProps) 
           <div className="lg:col-span-5 flex flex-col gap-5">
             <div className="relative h-[250px] sm:h-[300px] rounded-3xl overflow-hidden shadow-md border border-slate-100 bg-[#08182E]/5 flex items-center justify-center p-3 group">
               <img
-                src="/src/assets/images/shree_shyam_logo_1780747844943.png"
+                src={shreeShyamLogo}
                 onError={(e) => {
                   (e.target as HTMLImageElement).src =logoFallback;
                 }}

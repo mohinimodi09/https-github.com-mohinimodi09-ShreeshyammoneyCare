@@ -6,6 +6,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { Landmark, ArrowRight, ShieldCheck, HeartHandshake, Eye, Sparkles, Network } from 'lucide-react';
+import loanSyndicationBanner from '@/src/assets/images/loan_syndication_banner_1780230314924.png';
 
 interface LoanSyndicationSectionProps {
   onTriggerContact: (service: string, extraNote: string) => void;
@@ -95,7 +96,7 @@ export default function LoanSyndicationSection({ onTriggerContact }: LoanSyndica
           <div className="lg:col-span-5 order-1 lg:order-2">
             <div className="relative h-[320px] sm:h-[420px] lg:h-[480px] rounded-3xl overflow-hidden shadow-lg border border-slate-100 bg-[#08182E]/5 flex items-center justify-center p-3 group">
               <img 
-                src="/src/assets/images/loan_syndication_banner_1780230314924.png"
+                src={loanSyndicationBanner}
                 alt="Loan Syndication"
                 className="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-700 pointer-events-none"
                 referrerPolicy="no-referrer"

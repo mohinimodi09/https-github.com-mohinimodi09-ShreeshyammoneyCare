@@ -6,6 +6,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { ShieldCheck, ArrowRight, ClipboardCheck, Sparkles } from 'lucide-react';
+import ipoAdvisoryBanner from '@/src/assets/images/ipo_advisory_banner_1780230292456.png';
 
 interface IpoAdvisorySectionProps {
   onTriggerContact: (service: string, extraNote: string) => void;
@@ -34,7 +35,7 @@ export default function IpoAdvisorySection({ onTriggerContact }: IpoAdvisorySect
           {/* Left Column - Custom high-fidelity IPO Advisory Banner */}
           <div className="relative h-[300px] sm:h-[380px] lg:h-[440px] rounded-3xl overflow-hidden shadow-md border border-slate-100 bg-[#08182E]/5 flex items-center justify-center p-4 group">
             <img
-              src="/src/assets/images/ipo_advisory_banner_1780230292456.png"
+              src={ipoAdvisoryBanner}
               alt="IPO Advisory Services"
               className="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-700 pointer-events-none"
               referrerPolicy="no-referrer"

@@ -6,6 +6,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Landmark, CalendarCheck, FileSliders } from 'lucide-react';
 import logoFallback from '@/src/assets/images/Logo.png';
+import shreeShyamLogo from '@/src/assets/images/shree_shyam_logo_1780747844943.png';
 interface NavbarProps {
   onNavigate: (sectionId: string) => void;
   consultationCount: number;
@@ -68,7 +69,7 @@ export default function Navbar({ onNavigate, consultationCount, onLogoClick }: N
               className="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden bg-[#08182E]/95 p-0.5 flex items-center justify-center shrink-0 shadow-lg border-2 border-amber-500/50 hover:border-amber-500 hover:scale-110 active:scale-95 transition-all duration-300 relative"
             >
               <img
-                src="/src/assets/images/shree_shyam_logo_1780747844943.png"
+                src={shreeShyamLogo}
                 onError={(e) => {
                   (e.target as HTMLImageElement).src =logoFallback;
                 }}

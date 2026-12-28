@@ -17,6 +17,7 @@ import Footer from './components/Footer';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, ShieldCheck, Sparkles, AlertCircle, ArrowUpRight } from 'lucide-react';
 import logoFallback from '@/src/assets/images/Logo.png';
+import shreeShyamLogo from '@/src/assets/images/shree_shyam_logo_1780747844943.png';
 export default function App() {
   const [selectedService, setSelectedService] = useState('IPO Listing & Advisory');
   const [checklistExtraNote, setChecklistExtraNote] = useState('');
@@ -144,7 +145,7 @@ export default function App() {
                 <div className="lg:col-span-5 flex flex-col items-center justify-center">
                   <div className="relative group w-64 h-64 sm:w-80 sm:h-80 rounded-full border-4 border-amber-500/40 p-1.5 overflow-hidden bg-[#08182E]/95 shadow-2xl transition-all duration-700 hover:border-amber-500/60">
                     <img
-                      src="/src/assets/images/shree_shyam_logo_1780747844943.png"
+                      src={shreeShyamLogo}
                       onError={(e) => {
                         (e.target as HTMLImageElement).src =logoFallback;
                       }}
