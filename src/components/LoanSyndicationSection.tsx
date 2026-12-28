@@ -6,7 +6,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { Landmark, ArrowRight, ShieldCheck, HeartHandshake, Eye, Sparkles, Network } from 'lucide-react';
-import loanSyndicationBanner from '@/src/assets/images/loan_syndication_banner_1780230314924.png';
 
 interface LoanSyndicationSectionProps {
   onTriggerContact: (service: string, extraNote: string) => void;
@@ -45,8 +44,8 @@ export default function LoanSyndicationSection({ onTriggerContact }: LoanSyndica
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          {/* Left Column (Copy content + 4 cards - 6 cols) - order-2 lg:order-1 */}
-          <div className="lg:col-span-6 order-2 lg:order-1 flex flex-col gap-6">
+          {/* Left Column (Copy content + 4 cards - 7 cols) - order-2 lg:order-1 */}
+          <div className="lg:col-span-7 order-2 lg:order-1 flex flex-col gap-6">
             <div>
               <span className="text-xs font-bold font-sans uppercase tracking-widest text-[#0F766E] bg-teal-50 px-4 py-1.5 rounded-full border border-teal-100 inline-block mb-3 shadow-sm">
                 Financing Solutions
@@ -92,16 +91,15 @@ export default function LoanSyndicationSection({ onTriggerContact }: LoanSyndica
             </div>
           </div>
 
-          {/* Right Column (Visual Banner - 6 cols) - order-1 lg:order-2 */}
-          <div className="lg:col-span-6 order-1 lg:order-2">
-            <div className="relative w-full aspect-[16/9] rounded-3xl overflow-hidden shadow-xl border border-slate-200/60 group">
+          {/* Right Column (Visual Banner - 5 cols) - order-1 lg:order-2 */}
+          <div className="lg:col-span-5 order-1 lg:order-2">
+            <div className="relative w-full max-w-[520px] mx-auto aspect-square rounded-3xl overflow-hidden shadow-xl border border-slate-200/60 group">
               <img 
-                src={loanSyndicationBanner}
-                alt="Loan Syndication"
-                className="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-700 pointer-events-none"
+                src="/assets/aistudio/Loan_Syndication_b35d9ae5.jpeg"
+                alt="Loan Syndication Services"
+                className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 pointer-events-none"
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0F766E]/10 via-transparent to-transparent pointer-events-none" />
             </div>
           </div>
         </div>
